@@ -1,19 +1,10 @@
 import type { Metadata } from 'next'
 import './globals.css'
+import { Navbar } from '@/components/navbar'
 
 export const metadata: Metadata = {
-  title: 'Deadpool — Bet on Narratives',
-  description: 'The prediction market for crypto narratives. Stake on which narrative will dominate CT this week. Early callers earn more.',
-  openGraph: {
-    title: 'Deadpool — Bet on Narratives',
-    description: 'The prediction market for crypto narratives. Stake on which narrative will dominate CT this week.',
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Deadpool — Bet on Narratives',
-    description: 'The prediction market for crypto narratives. Stake on which narrative will dominate CT this week.',
-  },
+  title: 'Ratio — Post your take. Get ratioed.',
+  description: 'Post hot takes, stake your reputation. Will you get ratioed or survive?',
 }
 
 export default function RootLayout({
@@ -23,11 +14,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="dark">
-      <body className="antialiased">
-        <div className="noise-overlay" />
-        <div className="grid-pattern min-h-screen">
+      <body className="min-h-screen bg-dark antialiased">
+        <Navbar />
+        <main className="max-w-2xl mx-auto px-4 pb-20">
           {children}
-        </div>
+        </main>
       </body>
     </html>
   )
